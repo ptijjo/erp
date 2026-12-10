@@ -1,6 +1,3 @@
-# ERP VIFAA — reprise technique
-
-Dépôt : https://github.com/ptijjo/erp — branche main. Documentation préparée le 10 décembre 2026 à partir d'une lecture statique de l'arborescence et des fichiers de configuration et d'infrastructure. Les commandes restent à valider sur un clone propre.
 
 ## Démarrage rapide (développement local)
 
